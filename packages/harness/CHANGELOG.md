@@ -1,5 +1,15 @@
 # @ai-sdk/harness
 
+## 1.0.200
+
+### Patch Changes
+
+- 6adfd2d: Use the sandbox supplied through `experimental_sandbox` for bash tool execution and descriptions. `createBashTool()` now returns synchronously without requiring a sandbox, and creates custom working directories during execution in the current sandbox.
+
+  Resolve dynamic tool descriptions in `HarnessAgent` using the current tool context and sandbox before sending them to the runtime.
+
+  - ai@7.0.188
+
 ## 1.0.199
 
 ### Patch Changes
